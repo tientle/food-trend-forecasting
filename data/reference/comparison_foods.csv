@@ -1,0 +1,21 @@
+search_term,food_category,selection_group
+chai latte,Beverages,comparison_candidate
+Thai tea,Beverages,comparison_candidate
+cold brew,Beverages,comparison_candidate
+hibiscus tea,Beverages,comparison_candidate
+tiramisu,Desserts,comparison_candidate
+panna cotta,Desserts,comparison_candidate
+banana pudding,Desserts,comparison_candidate
+creme brulee,Desserts,comparison_candidate
+pad thai,Main dishes,comparison_candidate
+shakshuka,Main dishes,comparison_candidate
+pho,Main dishes,comparison_candidate
+chicken parmesan,Main dishes,comparison_candidate
+tahini,Ingredients,comparison_candidate
+sesame oil,Ingredients,comparison_candidate
+black beans,Ingredients,comparison_candidate
+lentils,Ingredients,comparison_candidate
+pretzels,Snacks and baked goods,comparison_candidate
+banana bread,Snacks and baked goods,comparison_candidate
+granola,Snacks and baked goods,comparison_candidate
+pita chips,Snacks and baked goods,comparison_candidate

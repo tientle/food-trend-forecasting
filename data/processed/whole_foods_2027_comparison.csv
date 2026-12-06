@@ -1,0 +1,23 @@
+search_term,predicted_probability,growth_alert,rank,prediction_status
+single origin coffee,0.6935944093498443,True,1.0,Growth alert
+cascara,0.5792837020217497,True,2.0,Growth alert
+olive oil shots,0.43389651367332344,True,4.0,Growth alert
+ultra processed foods,0.4320909758477767,True,5.0,Growth alert
+crab rangoon dip,0.42899939739358106,True,6.0,Growth alert
+Japanese milk bread,0.4197267185040938,True,7.0,Growth alert
+dense bean salad,0.4087278745693709,True,10.0,Growth alert
+smash burger tacos,0.35068935341034596,True,20.0,Growth alert
+Japanese curry,0.34481171201401845,True,21.0,Growth alert
+radicchio,0.3447371378687498,True,22.0,Growth alert
+crispy chickpeas,0.2987551922858419,True,29.0,Growth alert
+collagen water,0.2692813059909238,True,32.0,Growth alert
+butter beans,0.26547789884885137,True,33.0,Growth alert
+dandelion greens,0.2607984312416049,True,36.0,Growth alert
+sea moss gel,0.2464140424030412,False,40.0,No growth alert
+bitter melon,0.24597607081082964,False,41.0,No growth alert
+lupini beans,0.195198799963875,False,47.0,No growth alert
+omurice,0.15246967439669817,False,52.0,No growth alert
+birria ramen,0.07738868712397076,False,57.0,No growth alert
+single origin chocolate,,,,Insufficient search data
+shio pan,,,,Insufficient search data
+upcycled food,,,,Insufficient search data
