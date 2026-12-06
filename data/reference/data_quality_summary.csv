@@ -1,0 +1,52 @@
+search_term,observations,start_date,end_date,missing_values,zero_values,zero_pct,mean_interest,std_interest,max_interest,quality_status,eda_decision
+avocado oil,260,2021-12-05,2026-11-22,0,0,0.0,34.49,13.55,100,pass,retain
+beef tallow,260,2021-12-05,2026-11-22,0,0,0.0,19.17,15.47,100,pass,retain
+birria ramen,260,2021-12-05,2026-11-22,0,0,0.0,45.18,10.69,100,pass,retain
+bitter melon,260,2021-12-05,2026-11-22,0,0,0.0,12.62,6.08,100,pass,retain
+buckwheat,260,2021-12-05,2026-11-22,0,0,0.0,51.07,7.12,100,pass,retain
+butter beans,260,2021-12-05,2026-11-22,0,0,0.0,50.63,11.21,100,pass,retain
+cacao pulp,260,2021-12-05,2026-11-22,0,257,98.85,0.78,8.4,100,low_search_volume,insufficient_data
+cactus water,260,2021-12-05,2026-11-22,0,0,0.0,52.1,11.46,100,pass,retain
+cascara,260,2021-12-05,2026-11-22,0,0,0.0,6.78,5.9,100,pass,retain
+chamoy candy,260,2021-12-05,2026-11-22,0,0,0.0,37.78,11.25,100,pass,retain
+collagen water,260,2021-12-05,2026-11-22,0,0,0.0,10.03,15.02,100,pass,retain
+cottage cheese,260,2021-12-05,2026-11-22,0,0,0.0,45.7,21.98,100,pass,retain
+crab rangoon dip,260,2021-12-05,2026-11-22,0,1,0.38,21.42,14.28,100,pass,retain
+crispy chickpeas,260,2021-12-05,2026-11-22,0,0,0.0,51.54,14.14,100,pass,retain
+dandelion greens,260,2021-12-05,2026-11-22,0,0,0.0,46.87,15.59,100,pass,retain
+date caramel,260,2021-12-05,2026-11-22,0,2,0.77,23.72,15.06,100,pass,retain
+date syrup,260,2021-12-05,2026-11-22,0,0,0.0,25.9,12.4,100,pass,retain
+dense bean salad,260,2021-12-05,2026-11-22,0,119,45.77,20.93,23.65,100,review_needed,retain
+drinking vinegar,260,2021-12-05,2026-11-22,0,0,0.0,71.92,10.53,100,pass,retain
+freeze dried candy,260,2021-12-05,2026-11-22,0,0,0.0,26.02,21.93,100,pass,retain
+frozen dumplings,260,2021-12-05,2026-11-22,0,0,0.0,57.85,13.41,100,pass,retain
+guajillo pepper,260,2021-12-05,2026-11-22,0,1,0.38,40.12,12.58,100,pass,retain
+hearts of palm pasta,260,2021-12-05,2026-11-22,0,8,3.08,35.55,15.72,100,pass,retain
+instant espresso,260,2021-12-05,2026-11-22,0,0,0.0,18.91,14.57,100,pass,retain
+instant ramen,260,2021-12-05,2026-11-22,0,0,0.0,47.92,7.13,100,pass,retain
+Japanese curry,260,2021-12-05,2026-11-22,0,0,0.0,32.24,12.42,100,pass,retain
+Japanese milk bread,260,2021-12-05,2026-11-22,0,0,0.0,39.57,12.11,100,pass,retain
+kelp noodles,260,2021-12-05,2026-11-22,0,0,0.0,25.53,11.94,100,pass,retain
+lupini beans,260,2021-12-05,2026-11-22,0,0,0.0,44.15,14.18,100,pass,retain
+milk tea,260,2021-12-05,2026-11-22,0,0,0.0,62.75,8.52,100,pass,retain
+mushroom coffee,260,2021-12-05,2026-11-22,0,0,0.0,36.05,19.8,100,pass,retain
+okara flour,260,2021-12-05,2026-11-22,0,253,97.31,2.37,14.34,100,low_search_volume,insufficient_data
+olive oil shots,260,2021-12-05,2026-11-22,0,139,53.46,19.09,25.26,100,low_search_volume,retain
+omurice,260,2021-12-05,2026-11-22,0,0,0.0,56.17,10.76,100,pass,retain
+prebiotic soda,260,2021-12-05,2026-11-22,0,4,1.54,12.29,14.25,100,pass,retain
+radicchio,260,2021-12-05,2026-11-22,0,0,0.0,27.66,7.08,100,pass,retain
+sea moss,260,2021-12-05,2026-11-22,0,0,0.0,51.3,9.1,100,pass,retain
+sea moss gel,260,2021-12-05,2026-11-22,0,0,0.0,25.62,9.08,100,pass,retain
+shio pan,260,2021-12-05,2026-11-22,0,224,86.15,7.04,18.73,100,low_search_volume,retain_sparse
+single origin chocolate,260,2021-12-05,2026-11-22,0,231,88.85,3.01,10.32,100,low_search_volume,retain_sparse
+single origin coffee,260,2021-12-05,2026-11-22,0,8,3.08,7.16,9.73,100,pass,retain
+sleepy girl mocktail,260,2021-12-05,2026-11-22,0,106,40.77,5.47,11.25,100,review_needed,retain
+smash burger tacos,260,2021-12-05,2026-11-22,0,76,29.23,21.57,18.67,100,review_needed,retain
+soup dumplings,260,2021-12-05,2026-11-22,0,0,0.0,47.81,12.76,100,pass,retain
+sourdough crackers,260,2021-12-05,2026-11-22,0,0,0.0,41.48,21.89,100,pass,retain
+sparkling tea,260,2021-12-05,2026-11-22,0,0,0.0,17.07,11.33,100,pass,retain
+tempeh,260,2021-12-05,2026-11-22,0,0,0.0,55.65,9.31,100,pass,retain
+ultra processed foods,260,2021-12-05,2026-11-22,0,22,8.46,14.51,13.09,100,pass,retain
+upcycled food,260,2021-12-05,2026-11-22,0,228,87.69,3.93,14.15,100,low_search_volume,retain_sparse
+vegan tuna,260,2021-12-05,2026-11-22,0,0,0.0,50.37,15.23,100,pass,retain
+yaupon tea,260,2021-12-05,2026-11-22,0,15,5.77,7.76,6.84,100,pass,retain

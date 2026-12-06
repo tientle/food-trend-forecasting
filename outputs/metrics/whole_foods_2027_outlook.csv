@@ -1,0 +1,23 @@
+search_term,trend_category_paraphrase,event_timestamp,search_interest,is_partial,region,source,selection_group,quality_status,rolling_mean_4w,rolling_mean_12w,previous_mean_4w,growth_4w_pct,previous_year_mean_4w,yoy_growth_pct,volatility_12w,nonzero_weeks_12w,growth_eligible
+single origin coffee,Food provenance,2026-11-22,25,False,US,Google Trends,whole_foods_candidate,pass,14.75,10.5,8.75,68.57142857142857,8.75,68.57142857142857,4.999999999999932,12.0,True
+single origin chocolate,Food provenance,2026-11-22,11,False,US,Google Trends,whole_foods_candidate,low_search_volume,8.0,4.083333333333333,0.0,,0.0,,7.692479601808667,3.0,False
+collagen water,Beauty nutrition,2026-11-22,6,False,US,Google Trends,whole_foods_candidate,pass,8.0,9.666666666666666,11.0,-27.27272727272727,11.0,-27.27272727272727,1.723280873711072,12.0,True
+sea moss gel,Beauty nutrition,2026-11-22,12,False,US,Google Trends,whole_foods_candidate,pass,13.0,14.75,14.25,-8.771929824561408,19.0,-31.57894736842105,1.9128750374999377,12.0,True
+olive oil shots,Beauty nutrition,2026-11-22,33,False,US,Google Trends,whole_foods_candidate,low_search_volume,40.75,36.166666666666664,42.0,-2.9761904761904767,35.25,15.602836879432624,13.175965262782995,11.0,True
+omurice,Japanese comfort food,2026-11-22,46,False,US,Google Trends,whole_foods_candidate,pass,50.25,48.5,48.25,4.145077720207246,62.75,-19.920318725099605,4.316985480212412,12.0,True
+shio pan,Japanese comfort food,2026-11-22,40,False,US,Google Trends,whole_foods_candidate,low_search_volume,11.0,13.333333333333334,10.0,10.000000000000009,78.75,-86.03174603174604,18.999202535098622,5.0,False
+Japanese milk bread,Japanese comfort food,2026-11-22,90,False,US,Google Trends,whole_foods_candidate,pass,57.25,46.5,43.0,33.13953488372092,71.5,-19.930069930069926,15.865915439308035,12.0,True
+Japanese curry,Japanese comfort food,2026-11-22,28,False,US,Google Trends,whole_foods_candidate,pass,35.0,40.416666666666664,35.5,-1.4084507042253502,41.0,-14.634146341463417,10.774197572595883,12.0,True
+birria ramen,Reinvented dishes,2026-11-22,42,False,US,Google Trends,whole_foods_candidate,pass,49.5,47.166666666666664,43.5,13.793103448275868,51.75,-4.347826086956519,4.8958857186107885,12.0,True
+smash burger tacos,Reinvented dishes,2026-11-22,15,False,US,Google Trends,whole_foods_candidate,review_needed,24.75,29.5,31.0,-20.161290322580648,27.25,-9.174311926605505,7.255092255537758,12.0,True
+crab rangoon dip,Reinvented dishes,2026-11-22,42,False,US,Google Trends,whole_foods_candidate,pass,30.25,24.0,23.0,31.52173913043479,27.0,12.037037037037045,6.967456820494479,12.0,True
+ultra processed foods,Ingredient simplicity,2026-11-22,8,False,US,Google Trends,whole_foods_candidate,pass,12.75,15.5,17.0,-25.0,52.75,-75.82938388625593,5.3172104785053556,12.0,True
+bitter melon,Bitter flavors,2026-11-22,7,False,US,Google Trends,whole_foods_candidate,pass,8.5,10.666666666666666,10.75,-20.93023255813954,39.0,-78.2051282051282,2.0597146021777695,12.0,True
+radicchio,Bitter flavors,2026-11-22,45,False,US,Google Trends,whole_foods_candidate,pass,34.75,26.75,25.75,34.95145631067962,32.25,7.751937984496116,7.852330285277797,12.0,True
+dandelion greens,Bitter flavors,2026-11-22,30,False,US,Google Trends,whole_foods_candidate,pass,33.75,36.833333333333336,40.75,-17.177914110429448,32.25,4.651162790697683,4.174235549683674,12.0,True
+upcycled food,Food waste,2026-11-22,2,False,US,Google Trends,whole_foods_candidate,low_search_volume,0.5,0.16666666666666666,0.0,,0.0,,0.5773502691896257,1.0,False
+cascara,Food waste,2026-11-22,100,False,US,Google Trends,whole_foods_candidate,pass,31.75,14.583333333333334,5.75,452.17391304347825,5.5,477.27272727272725,27.06039821427526,12.0,True
+butter beans,Beans,2026-11-22,100,False,US,Google Trends,whole_foods_candidate,pass,77.5,71.83333333333333,68.5,13.138686131386867,67.75,14.39114391143912,9.093787423124015,12.0,True
+dense bean salad,Beans,2026-11-22,10,False,US,Google Trends,whole_foods_candidate,review_needed,16.0,22.583333333333332,23.5,-31.914893617021278,31.25,-48.8,7.925314256268035,12.0,True
+lupini beans,Beans,2026-11-22,44,False,US,Google Trends,whole_foods_candidate,pass,49.5,53.916666666666664,51.0,-2.941176470588236,49.75,-0.5025125628140725,8.447251659922454,12.0,True
+crispy chickpeas,Beans,2026-11-22,49,False,US,Google Trends,whole_foods_candidate,pass,49.0,48.333333333333336,48.25,1.5544041450777257,47.25,3.703703703703698,10.560073461636211,12.0,True

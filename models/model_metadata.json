@@ -1,0 +1,29 @@
+{
+    "model_name": "Random Forest",
+    "classification_threshold": 0.26,
+    "forecast_horizon_weeks": 12,
+    "forecast_date": "2026-11-22",
+    "feature_names": [
+        "growth_4w",
+        "growth_12w",
+        "growth_yoy",
+        "momentum_4_12",
+        "momentum_12_26",
+        "momentum_12_52",
+        "relative_volatility_12w",
+        "nonzero_ratio_12w",
+        "current_relative_interest",
+        "week_sin",
+        "week_cos"
+    ],
+    "sklearn_version": "1.9.1",
+    "test_metrics": {
+        "accuracy": 0.8149,
+        "precision": 0.3889,
+        "recall": 0.4792,
+        "f1": 0.4293,
+        "roc_auc": 0.7848,
+        "average_precision": 0.3651,
+        "brier_score": 0.1075
+    }
+}
