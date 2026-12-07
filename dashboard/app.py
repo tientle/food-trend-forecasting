@@ -1,5 +1,6 @@
 
 import os
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -263,8 +264,76 @@ st.markdown(
 st.divider()
 
 
+# Public playback uses the actual exported Kafka results.
+# Each browser session has its own independent replay cursor.
+REPLAY_MODE = False
+if not LIVE_MODE:
+    REPLAY_MODE = st.radio(
+        "Dashboard mode",
+        ["Explore full results", "Stream historical data"],
+        horizontal=True,
+    ) == "Stream historical data"
+
+    if "replay_cursor" not in st.session_state:
+        st.session_state.replay_cursor = 0.0
+        st.session_state.replay_running = False
+        st.session_state.replay_clock = time.monotonic()
+        st.session_state.replay_speed = 10
+
+    if not REPLAY_MODE:
+        st.session_state.replay_running = False
+
+
+def advance_replay(total):
+    now = time.monotonic()
+    if st.session_state.replay_running:
+        elapsed = max(0, now - st.session_state.replay_clock)
+        st.session_state.replay_cursor = min(
+            total, st.session_state.replay_cursor
+            + elapsed * 20 * st.session_state.replay_speed
+        )
+        if st.session_state.replay_cursor >= total:
+            st.session_state.replay_running = False
+    st.session_state.replay_clock = now
+
+
+def replay_controls(observations, predictions):
+    observations = observations.sort_values(
+        ["event_timestamp", "search_term"]
+    ).reset_index(drop=True)
+    total = len(observations)
+    advance_replay(total)
+    st.subheader("Stream historical food trends")
+    st.caption(
+        "Interactive playback of recorded Kafka pipeline outputs. "
+        "No new Kafka messages, database writes or model inference "
+        "are performed in this public mode."
+    )
+    a, b, c, d = st.columns(4)
+    if a.button("Start streaming", disabled=st.session_state.replay_running or st.session_state.replay_cursor >= total, key="replay_play"):
+        st.session_state.replay_running = True
+        st.session_state.replay_clock = time.monotonic()
+    if b.button("Pause", disabled=not st.session_state.replay_running, key="replay_pause"):
+        st.session_state.replay_running = False
+    if c.button("Reset", key="replay_reset"):
+        st.session_state.replay_running = False
+        st.session_state.replay_cursor = 0.0
+        st.session_state.replay_clock = time.monotonic()
+    d.selectbox("Playback speed", [1, 5, 10, 50], format_func=lambda x: f"{x}×", key="replay_speed")
+    count = int(st.session_state.replay_cursor)
+    visible = observations.iloc[:count].copy()
+    # Match by event ID, not merely by week, to avoid revealing
+    # forecasts for events that have not arrived yet.
+    forecasts = predictions[predictions["event_id"].isin(visible["event_id"])].copy()
+    status = "Complete" if count == total else ("Playing" if st.session_state.replay_running else "Paused" if count else "Ready")
+    st.progress(count / total if total else 0.0, text=f"{status} · {count:,} / {total:,} observations")
+    st.caption("Replay date: " + (visible["event_timestamp"].max().strftime("%B %d, %Y") if count else "Waiting to start"))
+    st.caption("1× matches the producer's nominal 20 events per second. Playback refreshes every 2 seconds.")
+    return visible, forecasts
+
+
 @st.fragment(
-    run_every=REFRESH_SECONDS if LIVE_MODE else None
+    run_every=REFRESH_SECONDS if LIVE_MODE else (2 if REPLAY_MODE else None)
 )
 def render_dashboard():
 
@@ -277,6 +346,8 @@ def render_dashboard():
             observations, predictions = load_live_data()
         else:
             observations, predictions = load_snapshot()
+            if REPLAY_MODE:
+                observations, predictions = replay_controls(observations, predictions)
 
     except Exception as error:
         st.error(
@@ -331,7 +402,7 @@ def render_dashboard():
             unsafe_allow_html=True,
         )
 
-    else:
+    elif not REPLAY_MODE:
         data_through = (
             observations["event_timestamp"]
             .max()
@@ -378,6 +449,9 @@ def render_dashboard():
         )
 
     if observations.empty:
+        if REPLAY_MODE:
+            for col, label in zip(st.columns(4), ["Search observations", "Foods tracked", "Forecasts generated", "Latest growth alerts"]):
+                col.metric(label, 0)
         st.info("Waiting for the first search observations.")
         return
 
@@ -445,6 +519,16 @@ def render_dashboard():
             "Predictions will appear when eligible "
             "observations reach January 2026."
         )
+        st.header("Explore a food")
+        options = sorted(observations["search_term"].unique(), key=str.lower)
+        food = st.selectbox("Choose a food or search term", options, format_func=food_label, key="warmup_food")
+        history = observations[observations["search_term"] == food].sort_values("event_timestamp").copy()
+        history["12-week average"] = history["search_interest"].rolling(12, min_periods=12).mean()
+        fig = go.Figure()
+        fig.add_scatter(x=history["event_timestamp"], y=history["search_interest"], name="Weekly search interest", mode="lines+markers", line=dict(color=BEIGE))
+        fig.add_scatter(x=history["event_timestamp"], y=history["12-week average"], name="12-week average", line=dict(color=GREEN, width=3))
+        fig.update_yaxes(range=[0, 105], title="Relative search interest")
+        display_chart(fig)
         return
 
     if latest_date < latest_observation:
@@ -455,7 +539,7 @@ def render_dashboard():
             "processing or may be ineligible."
         )
 
-    if LIVE_MODE:
+    if LIVE_MODE or REPLAY_MODE:
         st.caption(
             "During replay, the latest forecast week "
             "may be incomplete while events arrive."
@@ -783,6 +867,13 @@ def render_dashboard():
     # ------------------------------------
     # Whole Foods comparison
     # ------------------------------------
+
+    if REPLAY_MODE and st.session_state.replay_running:
+        st.caption("Pause playback to explore the retrospective Whole Foods comparison and model evaluation.")
+        return
+
+    if REPLAY_MODE:
+        st.caption("The following sections provide retrospective project context, not information available at the replay date.")
 
     st.header("Whole Foods vs. machine learning")
 
@@ -1141,7 +1232,7 @@ def render_dashboard():
     pipeline_summary = pd.DataFrame(
         {
             "Metric": [
-                "Raw observations stored",
+                "Observations displayed" if REPLAY_MODE else "Raw observations stored",
                 "Unique search terms",
                 "Forecasts generated",
                 "Latest eligible forecasts",
