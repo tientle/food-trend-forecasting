@@ -5,6 +5,7 @@ pandas
 numpy
 scikit-learn==1.9.1
 joblib
-streamlit
+streamlit>=1.37
 plotly
+graphviz
 pytest

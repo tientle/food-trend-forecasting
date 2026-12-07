@@ -24,4 +24,4 @@ venv/
 
 # Local database storage
 postgres_data/
-kafka_data/
+kafka_data/.env
