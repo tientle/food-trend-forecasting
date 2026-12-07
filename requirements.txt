@@ -1,0 +1,11 @@
+confluent-kafka
+psycopg2-binary
+python-dotenv
+pandas
+numpy
+scikit-learn==1.9.1
+joblib
+streamlit>=1.37
+plotly
+graphviz
+pytest
